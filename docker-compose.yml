@@ -6,7 +6,7 @@ services:
       APP_URL: http://localhost:8012
       APP_KEY: ${APP_KEY}
       APP_ENV: production
-      APP_DEBUG: "true"
+      APP_DEBUG: "false"
       REQUIRE_HTTPS: "false"
       PHANTOMJS_PDF_GENERATION: "false"
       PDF_GENERATOR: snappdf
