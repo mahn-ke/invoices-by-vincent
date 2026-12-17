@@ -1,8 +1,6 @@
 services:
   app:
-    build:
-      context: .
-    image: invoiceninja/invoiceninja-debian:${TAG:-latest}
+    image: ghcr.io/mahn-ke/invoices-by-vincent/app:latest
     restart: unless-stopped
     environment: 
       APP_URL: http://localhost:8012
