@@ -58,7 +58,7 @@ services:
         condition: service_healthy
 
   mysql:
-    image: mysql:9@sha256:2649e23cc0ddb47550b1d4159662390e43a2326a190ae40365479ef94bded9c0
+    image: mysql:26@sha256:b2d806b60b499a55279a781a292f057263190c4a769e81cd18af013b31ebee92
     restart: unless-stopped
     environment: 
       MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
