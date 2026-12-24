@@ -1,6 +1,6 @@
 services:
   app:
-    image: ghcr.io/mahn-ke/invoices-by-vincent/app:latest@sha256:865543fd998e37caf615b0a2f2d6276a3cde1183dd8ed4be2de1b3d6a0d7cd50
+    image: ghcr.io/mahn-ke/invoices-by-vincent/app:latest@sha256:a0e03350e11180924c3ed84a62f1f119e474feaf59ccc215f6599b8eac752ee7
     restart: unless-stopped
     environment: 
       APP_URL: http://localhost:8012
