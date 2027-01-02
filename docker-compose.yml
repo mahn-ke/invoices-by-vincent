@@ -46,7 +46,7 @@ services:
         condition: service_healthy
 
   nginx:
-    image: ghcr.io/mahn-ke/invoices-by-vincent/nginx:latest@sha256:7e62256970281b462d2a06951afaf9232e9dbcd71c0670697e380b48201aeb78
+    image: ghcr.io/mahn-ke/invoices-by-vincent/nginx:latest@sha256:a9e646786b12712e89b5383e02c9cfd0d93b4ac37b1e6ab2e5b7f9d7e49cfdf8
     restart: unless-stopped
     ports:
       - "3008:80"
